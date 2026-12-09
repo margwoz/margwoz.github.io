@@ -424,6 +424,7 @@ h1 { max-width: 660px; margin-bottom: 24px; font-size: clamp(46px, 6vw, 76px); f
 .resume-list {
   margin: 0;
   padding-left: 1.2rem;
+  max-width: 97%;
   display: grid;
   gap: 0.5rem;
   color: #334155;

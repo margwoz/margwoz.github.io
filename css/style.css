@@ -176,8 +176,20 @@ h1 { max-width: 660px; margin-bottom: 24px; font-size: clamp(46px, 6vw, 76px); f
   }
 }
 
-.tag-list { margin-bottom: 20px; }
-.tag-list span { padding: 5px 8px; border-radius: 6px; background: #fff5ed; color: #5d6c83; font-size: 9px; font-weight: 700; }
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem; /* Increases space between tags */
+}
+.tag-list span {
+  font-size: 1rem;         /* Up from typical 0.8rem–0.85rem tag sizes */
+  font-weight: 500;        /* Slightly bolder for better legibility */
+  padding: 0.45rem 0.9rem; /* Larger clickable/readable pill area */
+  line-height: 1.4;
+  border-radius: 6px;
+  background: #fff5ed;
+  color: #000000;
+}
 .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); font-size: 12px; font-weight: 800; }
 .text-link span { transition: transform .2s ease; }
 .text-link:hover span { transform: translateX(4px); }
@@ -440,7 +452,7 @@ h1 { max-width: 660px; margin-bottom: 24px; font-size: clamp(46px, 6vw, 76px); f
 
 .resume-skills-grid h3 {
   margin: 0 0 0.85rem;
-  font-size: 1.05rem;
+  font-size: 1.55rem;
 }
 
 .projects-header-actions {
